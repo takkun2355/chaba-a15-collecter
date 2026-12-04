@@ -1,0 +1,49 @@
+# Operating systems
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors
+.idea/
+*.swp
+*.swo
+.vscode/*
+!.vscode/extensions.json
+
+# Rust and Tauri build output
+/target/
+/src-tauri/target/
+/src-tauri/.tauri/
+/src-tauri/gen/schemas/
+
+# JavaScript build output
+/node_modules/
+/dist/
+/coverage/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Browser profiles and local runtime data
+**/chrome-profile/
+**/user-data/
+/data/
+/logs/
+/backups/
+/reports/local/
+
+# SQLite runtime databases and transient journal files
+*.db
+*.sqlite
+*.sqlite3
+*.db-shm
+*.db-wal
+*.sqlite-shm
+*.sqlite-wal
+

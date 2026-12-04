@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Chaba A15 Collector Feasibility Prototype",
+  "version": "0.1.0",
+  "description": "Manually inspect information already rendered in the active X tab.",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_title": "Collect visible X page",
+    "default_popup": "popup.html"
+  }
+}
+
