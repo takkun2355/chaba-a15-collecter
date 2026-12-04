@@ -11,6 +11,8 @@ GOAL 1 では、既存Chromeのログイン済みセッションから、ユー�
 ## 文書
 
 - [製品仕様](docs/SPECIFICATION.md)
+- [GOAL 1: 取得方式の実現性検証](docs/GOAL-001.md)
+- [GOAL 1 テスト結果](docs/TEST-RESULTS.md)
 - [開発環境の準備](docs/SETUP.md)
 - [プロトタイプの操作手順](prototype/chrome-extension/README.md)
 
@@ -22,6 +24,8 @@ GOAL 1 のプロトタイプには Node.js と Chrome が必要です。自動�
 node --version
 node --test prototype/chrome-extension/tests/core.test.cjs
 ~~~
+
+直近のChrome手動確認は [テスト結果](docs/TEST-RESULTS.md) に記録しています。実アカウントの投稿本文、ID、URL、メディアURLは報告・Gitに保存していません。
 
 Chromeで拡張機能を読み込む手順は、プロトタイプのREADMEを参照してください。テスト対象ページはユーザー自身が通常のChrome画面で開き、拡張機能から明示的に取得します。
 

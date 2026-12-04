@@ -37,6 +37,7 @@ Desktop.ini
 /logs/
 /backups/
 /reports/local/
+*.log
 
 # SQLite runtime databases and transient journal files
 *.db
